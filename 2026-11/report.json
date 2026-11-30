@@ -5,39 +5,39 @@
     "year": 2026,
     "data_cutoff": "2026-11-30"
   },
-  "verdict": "TÍCH CỰC — PHỤC HỒI ĐỔI MỚI",
+  "verdict": "TÍCH CỰC — TĂNG TRƯỞNG ỔN ĐỊNH",
   "verdict_class": "green",
-  "verdict_reason": "Chỉ số PMI sản xuất tháng 11 đạt 52.4 điểm, đánh dấu tháng thứ 5 liên tiếp nằm trên ngưỡng mở rộng. CPI YoY hạ nhiệt về 3.82% nằm sâu dưới mục tiêu 4.5%, cán cân thương mại ghi nhận xuất siêu 2.34 tỷ USD.",
+  "verdict_reason": "Sản xuất mở rộng 5 tháng liên tiếp (PMI 52.4), CPI duy trì ở mức 3.78% dưới trần mục tiêu 4.5%, giải ngân FDI 11 tháng đạt kỷ lục 5 năm (21.8 tỷ USD) và xuất siêu duy trì đà tích cực 2.4 tỷ USD.",
   "hero_kpis": [
     {
       "label": "CPI YoY",
-      "value": "3.82",
+      "value": "3.78",
       "unit": "%",
       "delta": "Dưới mục tiêu 4.5%",
       "signal": "pos",
       "flag": "green"
     },
     {
-      "label": "PMI",
+      "label": "PMI Sản xuất",
       "value": "52.4",
       "unit": "điểm",
-      "delta": "+0.6 điểm MoM",
+      "delta": "Tháng thứ 5 trên ngưỡng 50",
       "signal": "pos",
       "flag": "green"
     },
     {
-      "label": "Xuất siêu YTD",
-      "value": "24.16",
+      "label": "Cán cân thương mại",
+      "value": "+2.4",
       "unit": "tỷ USD",
-      "delta": "+1.82 tỷ so cùng kỳ",
+      "delta": "11T xuất siêu 24.3 tỷ USD",
       "signal": "pos",
       "flag": "green"
     },
     {
-      "label": "Lãi suất LNH 1M",
-      "value": "4.15",
-      "unit": "%",
-      "delta": "-0.25% MoM",
+      "label": "FDI thực hiện",
+      "value": "21.8",
+      "unit": "tỷ USD",
+      "delta": "+7.8% YoY · Cao nhất 5 năm",
       "signal": "pos",
       "flag": "green"
     }
@@ -45,94 +45,33 @@
   "groups": [
     {
       "id": "group1",
-      "tab": "Sản xuất & Thương mại",
-      "title": "Tăng trưởng công nghiệp & Xuất nhập khẩu",
+      "tab": "Giá cả",
+      "title": "Giá cả — Lạm phát & Kim loại quý",
       "tag": "g1",
-      "source_note": "Nguồn: NSO & Tổng cục Hải quan",
-      "lead": "Chỉ số IIP toàn ngành công nghiệp tháng 11 ghi nhận mức tăng <span class=\"num\">8.60%</span> YoY, cao hơn mức <span class=\"num\">7.20%</span> của tháng 10. Động lực chính đến từ ngành chế biến chế tạo với mức tăng <span class=\"num\">9.80%</span>, cùng lúc kim ngạch xuất khẩu đạt <span class=\"num\">34.80 tỷ USD</span>, tăng <span class=\"num\">13.20%</span> so cùng kỳ năm trước. Sự gia tăng đơn hàng từ các thị trường chủ lực giúp cán cân thương mại giữ vững sắc xanh.",
+      "source_note": "Nguồn: NSO",
+      "lead": "CPI YoY tháng 11/2026 tăng <span class=\"num\">3.78%</span> so với cùng kỳ năm trước, tiếp tục duy trì xu hướng kiểm soát ổn định dưới mức mục tiêu <span class=\"num\">4.50%</span> của Quốc hội. Chỉ số MoM tăng nhẹ <span class=\"num\">0.25%</span> chủ yếu do nhóm hàng ăn và dịch vụ ăn uống tăng <span class=\"num\">0.31%</span> cùng giá nhiên liệu điều chỉnh nhẹ theo đà thế giới, trong khi lạm phát cơ bản đạt <span class=\"num\">2.68%</span> cùng kỳ.",
       "graph": {
         "type": "bar",
-        "title": "Tăng trưởng IIP YoY (Mốc mục tiêu 8.0%)",
+        "title": "CPI YoY qua các tháng vs Mục tiêu 4.50%",
         "items": [
           {
-            "label": "T9",
-            "value": 6.8,
+            "label": "Tháng 8",
+            "value": 4.12,
             "color": "pos"
           },
           {
-            "label": "T10",
-            "value": 7.2,
+            "label": "Tháng 9",
+            "value": 3.95,
             "color": "pos"
           },
           {
-            "label": "T11",
-            "value": 8.6,
-            "color": "pos"
-          },
-          {
-            "label": "Mục tiêu",
-            "value": 8,
-            "color": "target"
-          }
-        ]
-      },
-      "data_items": [
-        {
-          "name": "IIP toàn ngành",
-          "value": "+8.60%",
-          "signal": "pos",
-          "note": "MoM +1.40% ▲ · cùng kỳ 2025 tăng +7.20%"
-        },
-        {
-          "name": "PMI Sản xuất",
-          "value": "52.4 điểm",
-          "signal": "pos",
-          "note": "MoM +0.60 điểm ▲ · mốc phân ranh 50.0 điểm"
-        },
-        {
-          "name": "Xuất khẩu hàng hóa",
-          "value": "34.80 tỷ USD",
-          "signal": "pos",
-          "note": "YoY +13.20% ▲ · 11T lũy kế 362.50 tỷ USD"
-        },
-        {
-          "name": "Nhập khẩu hàng hóa",
-          "value": "32.46 tỷ USD",
-          "signal": "pos",
-          "note": "YoY +11.80% ▲ · 11T lũy kế 338.34 tỷ USD"
-        },
-        {
-          "name": "Cán cân thương mại",
-          "value": "+2.34 tỷ USD",
-          "signal": "pos",
-          "note": "Tháng trước xuất siêu +2.10 tỷ USD ▲"
-        }
-      ]
-    },
-    {
-      "id": "group2",
-      "tab": "Lạm phát & Giá cả",
-      "title": "Diễn biến CPI & Thị trường Vàng",
-      "tag": "g2",
-      "source_note": "Nguồn: TCTK",
-      "lead": "Chỉ số CPI YoY tháng 11 đạt <span class=\"num\">3.82%</span>, tiếp tục xu hướng hạ nhiệt từ mốc <span class=\"num\">4.10%</span> trong tháng 10 và nằm dưới ngưỡng kiểm soát <span class=\"num\">4.50%</span> của Quốc hội. Nhóm hàng ăn và dịch vụ ăn uống giảm nhẹ <span class=\"num\">0.15%</span> MoM, giúp kiềm chế lạm phát chung trong bối cảnh giá nhiên liệu thế giới hạ nhiệt.",
-      "graph": {
-        "type": "bar",
-        "title": "CPI YoY qua các tháng vs Mục tiêu 4.5%",
-        "items": [
-          {
-            "label": "T9",
-            "value": 4.25,
-            "color": "neg"
-          },
-          {
-            "label": "T10",
-            "value": 4.1,
-            "color": "pos"
-          },
-          {
-            "label": "T11",
+            "label": "Tháng 10",
             "value": 3.82,
+            "color": "pos"
+          },
+          {
+            "label": "Tháng 11",
+            "value": 3.78,
             "color": "pos"
           },
           {
@@ -145,127 +84,233 @@
       "data_items": [
         {
           "name": "CPI YoY",
-          "value": "3.82%",
+          "value": "3.78%",
           "signal": "pos",
-          "note": "MoM +0.08% ▲ · Lạm phát cơ bản 3.45%"
+          "note": "MoM +0.25% ▲ · Lạm phát cơ bản 2.68%"
         },
         {
-          "name": "CPI Bình quân 11T",
-          "value": "3.95%",
-          "signal": "pos",
-          "note": "Thấp hơn mục tiêu 4.50% của Chính phủ"
-        },
-        {
-          "name": "Chỉ số giá vàng",
-          "value": "+24.50%",
+          "name": "Chỉ số giá Vàng",
+          "value": "+28.45%",
           "signal": "neg",
-          "note": "YoY +24.50% ▲ · MoM +1.20% ▲"
+          "note": "MoM -1.15% ▼ · Bình quân 11T +36.20%"
         },
         {
           "name": "Chỉ số giá USD",
-          "value": "+3.10%",
+          "value": "+2.15%",
           "signal": "neu",
-          "note": "YoY +3.10% ▲ · MoM -0.45% ▼"
+          "note": "MoM +0.18% ▲ · Bình quân 11T +3.82%"
+        }
+      ]
+    },
+    {
+      "id": "group2",
+      "tab": "Sản xuất",
+      "title": "Sản xuất công nghiệp & PMI",
+      "tag": "g2",
+      "source_note": "Nguồn: NSO & S&P Global",
+      "lead": "Chỉ số sản xuất toàn ngành công nghiệp (IIP) tháng 11 ghi nhận đà tăng trưởng <span class=\"num\">8.60%</span> YoY, dẫn dắt bởi ngành chế biến chế tạo tăng <span class=\"num\">9.80%</span>. Cùng thời điểm, chỉ số PMI ngành sản xuất Việt Nam đạt <span class=\"num\">52.4</span> điểm, đánh dấu tháng thứ <span class=\"num\">5</span> liên tiếp nằm trên ngưỡng trung tính <span class=\"num\">50.0</span> điểm nhờ sản lượng và số lượng đơn đặt hàng mới duy trì đà mở rộng.",
+      "graph": {
+        "type": "bar",
+        "title": "PMI Sản xuất các tháng (Ngưỡng mở rộng 50.0)",
+        "items": [
+          {
+            "label": "Tháng 8",
+            "value": 51.6,
+            "color": "pos"
+          },
+          {
+            "label": "Tháng 9",
+            "value": 52.1,
+            "color": "pos"
+          },
+          {
+            "label": "Tháng 10",
+            "value": 52.8,
+            "color": "pos"
+          },
+          {
+            "label": "Tháng 11",
+            "value": 52.4,
+            "color": "pos"
+          },
+          {
+            "label": "Trung tính",
+            "value": 50,
+            "color": "target"
+          }
+        ]
+      },
+      "data_items": [
+        {
+          "name": "PMI Sản xuất",
+          "value": "52.4 điểm",
+          "signal": "pos",
+          "note": "T10 đạt 52.8 · Ngưỡng trung tính 50.0"
+        },
+        {
+          "name": "IIP Toàn ngành",
+          "value": "+8.60%",
+          "signal": "pos",
+          "note": "Chế biến chế tạo +9.80% · 11T +8.30%"
+        },
+        {
+          "name": "Bán lẻ hàng hóa & DV",
+          "value": "+9.40%",
+          "signal": "pos",
+          "note": "MoM +1.10% ▲ · 11T lũy kế +9.10%"
         }
       ]
     },
     {
       "id": "group3",
-      "tab": "Tiền tệ & Đầu tư",
-      "title": "Tín dụng, Lãi suất & Dòng vốn FDI",
+      "tab": "Ngoại thương",
+      "title": "Thương mại quốc tế & Dòng vốn FDI",
       "tag": "g3",
-      "source_note": "Nguồn: NHNN, VBMA & NSO",
-      "lead": "Tăng trưởng tín dụng toàn hệ thống đến ngày 30/11 đạt <span class=\"num\">11.85%</span> so với đầu năm, nhích tăng đáng kể từ mức <span class=\"num\">10.60%</span> hồi cuối tháng 10. Vốn FDI thực hiện 11 tháng ước đạt <span class=\"num\">21.70 tỷ USD</span>, tăng <span class=\"num\">7.80%</span> so với cùng kỳ, phản ánh niềm tin ổn định của nhà đầu tư nước ngoài.",
+      "source_note": "Nguồn: Hải quan & NSO",
+      "lead": "Tổng kim ngạch xuất nhập khẩu hàng hóa tháng 11 đạt <span class=\"num\">67.2</span> tỷ USD, tăng <span class=\"num\">11.5%</span> YoY; trong đó xuất khẩu đạt <span class=\"num\">34.8</span> tỷ USD và nhập khẩu đạt <span class=\"num\">32.4</span> tỷ USD, mang lại xuất siêu <span class=\"num\">2.4</span> tỷ USD. Lũy kế 11 tháng, vốn FDI thực hiện đạt <span class=\"num\">21.8</span> tỷ USD, tăng <span class=\"num\">7.8%</span> YoY — mốc cao nhất cùng kỳ trong <span class=\"num\">5</span> năm qua.",
       "graph": {
         "type": "bar",
-        "title": "Vốn FDI thực hiện 11 tháng (Tỷ USD)",
+        "title": "Cán cân thương mại theo tháng (tỷ USD)",
         "items": [
           {
-            "label": "11T-2024",
-            "value": 19.5,
+            "label": "Tháng 8",
+            "value": 2.1,
             "color": "pos"
           },
           {
-            "label": "11T-2025",
-            "value": 20.13,
+            "label": "Tháng 9",
+            "value": 2.3,
             "color": "pos"
           },
           {
-            "label": "11T-2026",
-            "value": 21.7,
+            "label": "Tháng 10",
+            "value": 2.8,
+            "color": "pos"
+          },
+          {
+            "label": "Tháng 11",
+            "value": 2.4,
             "color": "pos"
           }
         ]
       },
       "data_items": [
         {
-          "name": "Tăng trưởng tín dụng YTD",
-          "value": "+11.85%",
+          "name": "Xuất khẩu hàng hóa",
+          "value": "34.8 tỷ USD",
           "signal": "pos",
-          "note": "So với mức +10.60% tại thời điểm 31/10 ▲"
+          "note": "YoY +12.1% ▲ · 11T đạt 368.5 tỷ USD"
         },
         {
-          "name": "Lãi suất LNH 1M",
-          "value": "4.15%",
-          "signal": "pos",
-          "note": "Tháng trước 4.40% ▼ · kỳ hạn qua đêm 3.65%"
-        },
-        {
-          "name": "FDI đăng ký 11T",
-          "value": "29.80 tỷ USD",
-          "signal": "pos",
-          "note": "YoY +8.20% ▲ · đăng ký mới đạt 18.20 tỷ USD"
-        },
-        {
-          "name": "FDI thực hiện 11T",
-          "value": "21.70 tỷ USD",
-          "signal": "pos",
-          "note": "YoY +7.80% ▲ · mức kỷ lục 5 năm"
-        },
-        {
-          "name": "Phát hành TPDN",
-          "value": "28.50 nghìn tỷ",
+          "name": "Nhập khẩu hàng hóa",
+          "value": "32.4 tỷ USD",
           "signal": "neu",
-          "note": "YoY +14.20% ▲ · ngân hàng chiếm 68%"
+          "note": "YoY +10.8% ▲ · 11T đạt 344.2 tỷ USD"
+        },
+        {
+          "name": "Cán cân thương mại",
+          "value": "+2.4 tỷ USD",
+          "signal": "pos",
+          "note": "11T xuất siêu 24.3 tỷ USD · T10 xuất siêu 2.8 tỷ USD"
+        },
+        {
+          "name": "FDI thực hiện",
+          "value": "21.8 tỷ USD",
+          "signal": "pos",
+          "note": "YoY +7.8% ▲ · Đạt kỷ lục 5 năm"
+        }
+      ]
+    },
+    {
+      "id": "group4",
+      "tab": "Tiền tệ",
+      "title": "Thị trường Tiền tệ & Lãi suất",
+      "tag": "g4",
+      "source_note": "Nguồn: VBMA & VNBA",
+      "lead": "Lãi suất liên ngân hàng kỳ hạn qua đêm bình quân tháng 11 giảm xuống mức <span class=\"num\">3.65%</span>/năm từ mức <span class=\"num\">4.10%</span> của tháng trước, phản ánh thanh khoản hệ thống ngân hàng dồi dào trở lại. Tăng trưởng tín dụng toàn hệ thống tính đến ngày 25/11 đạt <span class=\"num\">11.85%</span> so với đầu năm, tiệm cận mục tiêu định hướng <span class=\"num\">15.0%</span> của Ngân hàng Nhà nước.",
+      "graph": {
+        "type": "bar",
+        "title": "Lãi suất LNH qua đêm bình quân (%/năm)",
+        "items": [
+          {
+            "label": "Tháng 8",
+            "value": 4.35,
+            "color": "neg"
+          },
+          {
+            "label": "Tháng 9",
+            "value": 4.2,
+            "color": "neg"
+          },
+          {
+            "label": "Tháng 10",
+            "value": 4.1,
+            "color": "neu"
+          },
+          {
+            "label": "Tháng 11",
+            "value": 3.65,
+            "color": "pos"
+          }
+        ]
+      },
+      "data_items": [
+        {
+          "name": "Lãi suất LNH qua đêm",
+          "value": "3.65%/năm",
+          "signal": "pos",
+          "note": "T10 đạt 4.10% ▼ · Giảm 45 bps"
+        },
+        {
+          "name": "Tăng trưởng tín dụng YTD",
+          "value": "11.85%",
+          "signal": "pos",
+          "note": "T10 đạt 10.65% ▲ · Mục tiêu cả năm 15.0%"
+        },
+        {
+          "name": "Tỷ giá USD/VND trung tâm",
+          "value": "24.280 VND",
+          "signal": "neu",
+          "note": "MoM +0.15% ▲ · YTD +1.85%"
         }
       ]
     }
   ],
   "risks": [
     {
-      "title": "Lạm phát chi phí đẩy từ căng thẳng địa chính trị",
-      "level": "amber",
-      "desc": "Rủi ro biến động giá nguyên vật liệu nhập khẩu và cước vận tải biển tăng do xung đột kéo dài."
+      "title": "Biến động địa chính trị & chi phí vận tải biển",
+      "level": "Trung bình",
+      "desc": "Rủi ro gián đoạn chuỗi cung ứng kéo dài có thể làm gia tăng chi phí logistics đối với các doanh nghiệp xuất nhập khẩu."
     },
     {
-      "title": "Áp lực đáo hạn trái phiếu doanh nghiệp cuối năm",
-      "level": "amber",
-      "desc": "Khối lượng TPDN riêng lẻ đáo hạn trong tháng 12/2026 dự kiến đạt khoảng 25 nghìn tỷ đồng."
+      "title": "Áp lực thanh toán ngoại tệ cuối năm",
+      "level": "Trung bình",
+      "desc": "Nhu cầu mua ngoại tệ tăng cao phục vụ chốt hợp đồng và trả nợ vay quốc tế trong tháng cuối năm."
     },
     {
-      "title": "Biến động tỷ giá USD/VND khi DXY neo cao",
-      "level": "red",
-      "desc": "Sức ép từ chính sách tiền tệ của Fed duy trì lãi suất cao hơn kéo dài tác động tới tỷ giá trong nước."
+      "title": "Sức mua nội địa phục hồi chậm",
+      "level": "Thấp",
+      "desc": "Tăng trưởng bán lẻ 9.4% phản ánh sức mua chưa bứt phá mạnh mẽ so với tiềm năng trước đại dịch."
     }
   ],
   "catalysts": [
     {
-      "title": "Đẩy mạnh giải ngân vốn đầu tư công tháng cuối năm",
-      "desc": "Chính phủ quyết liệt chỉ đạo đạt tỷ lệ giải ngân trên 95% kế hoạch năm 2026."
+      "title": "Đẩy nhanh giải ngân đầu tư công quý IV",
+      "desc": "Các dự án hạ tầng giao thông trọng điểm gia tăng tốc độ quyết toán vốn thúc đẩy lan tỏa tăng trưởng kinh tế."
     },
     {
-      "title": "Nhu cầu tiêu dùng mùa lễ hội bứt phá",
-      "desc": "Tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng dự kiến tăng trưởng mạnh quý IV."
+      "title": "Cao điểm đơn hàng xuất khẩu Lễ Tết",
+      "desc": "Nhu cầu hàng hóa phục vụ mùa mua sắm cuối năm tại các thị trường trọng điểm Mỹ và EU tăng vọt."
     },
     {
-      "title": "Làn sóng FDI công nghệ cao tiếp tục đổ vào Việt Nam",
-      "desc": "Các dự án bán dẫn và năng lượng tái tạo hoàn tất thủ tục cấp phép trong quý IV."
+      "title": "Thanh khoản hệ thống ngân hàng dồi dào",
+      "desc": "Lãi suất liên ngân hàng hạ nhiệt tạo dư địa cho các ngân hàng thương mại tăng tốc cung ứng tín dụng."
     }
   ],
   "key_takeaways": [
-    "⭐ Kinh tế Việt Nam tháng 11/2026 ghi nhận đà phục hồi tích cực với IIP tăng 8.60% YoY, PMI duy trì trên 52 điểm và lạm phát ổn định dưới mốc 4%.",
-    "Tín dụng bứt phá đạt 11.85% YTD hỗ trợ cho chu kỳ sản xuất kinh doanh cuối năm, cùng nguồn vốn FDI giải ngân đạt đỉnh 21.70 tỷ USD.",
-    "Áp lực tỷ giá và lạm phát nhập khẩu vẫn cần theo dõi sát sao trong bối cảnh các biến động tài chính toàn cầu khó lường."
+    "⭐ Kinh tế vĩ mô tháng 11/2026 tiếp tục quỹ đạo tích cực với đà mở rộng sản xuất (PMI 52.4) và lạm phát kiểm soát an toàn ở mức 3.78%.",
+    "Ngoại thương vững chắc với xuất siêu 2.4 tỷ USD trong tháng và giải ngân FDI 11 tháng đạt mốc kỷ lục 5 năm (21.8 tỷ USD).",
+    "Thanh khoản tiền tệ hạ nhiệt với lãi suất qua đêm lùi về 3.65%, tạo không gian thúc đẩy tăng trưởng tín dụng hoàn thành kế hoạch năm."
   ],
   "_sources_coverage": {
     "available": [
@@ -276,7 +321,8 @@
       "VNBA"
     ],
     "missing": [],
-    "user_override": false
+    "user_override": false,
+    "retry_hint": null
   },
   "_data_provenance": {
     "_rule": "Mọi số trong report.json phải trace được tới 1 file cụ thể trong sources_cache/",
@@ -287,21 +333,20 @@
         "FDI",
         "bán lẻ"
       ],
-      "customs_nov_2026.txt": [
-        "XNK",
-        "Cán cân thương mại"
-      ],
       "pmi_nov_2026_extracted.txt": [
         "PMI headline"
       ],
+      "customs_nov_2026.txt": [
+        "Xuất khẩu",
+        "Nhập khẩu",
+        "Cán cân thương mại"
+      ],
       "vbma_weekly_24-28nov_2026.txt": [
-        "LNH",
-        "TPDN",
-        "TPCP"
+        "Lãi suất LNH",
+        "Tỷ giá USD/VND"
       ],
       "vnba_monthly_nov_2026.txt": [
-        "tín dụng",
-        "lãi suất"
+        "Tăng trưởng tín dụng"
       ]
     }
   }
