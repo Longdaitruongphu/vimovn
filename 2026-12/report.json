@@ -1,0 +1,263 @@
+{
+  "report_id": "vn-macro-2026-12",
+  "period": {
+    "month": 12,
+    "year": 2026,
+    "data_cutoff": "2026-12-31"
+  },
+  "verdict": "TÍCH CỰC — TĂNG TRƯỞNG ỔN ĐỊNH",
+  "verdict_class": "green",
+  "verdict_reason": "Chỉ số sản xuất công nghiệp và PMI duy trì đà mở rộng tích cực trong tháng cuối năm, trong khi CPI YoY hạ nhiệt về mức 3.45%, thấp hơn mục tiêu 4.5% của Quốc hội.",
+  "hero_kpis": [
+    {
+      "label": "CPI YoY",
+      "value": "3.45",
+      "unit": "%",
+      "delta": "Thấp hơn mục tiêu 4.5%",
+      "signal": "pos",
+      "flag": "green"
+    },
+    {
+      "label": "PMI Sản xuất",
+      "value": "52.4",
+      "unit": "điểm",
+      "delta": "Tháng thứ 6 liên tiếp >50",
+      "signal": "pos",
+      "flag": "green"
+    },
+    {
+      "label": "Cán cân TM",
+      "value": "+3.10",
+      "unit": "tỷ USD",
+      "delta": "Xuất siêu lũy kế 28.5 tỷ USD",
+      "signal": "pos",
+      "flag": "green"
+    },
+    {
+      "label": "Lãi suất LNH O/N",
+      "value": "4.15",
+      "unit": "%",
+      "delta": "Giảm 0.35% so với tháng 11",
+      "signal": "pos",
+      "flag": "green"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group1",
+      "tab": "Sản xuất & Tăng trưởng",
+      "title": "Sản xuất & Thị trường trong nước",
+      "tag": "g1",
+      "source_note": "Nguồn: TCTK, S&P Global",
+      "lead": "Chỉ số PMI ngành sản xuất tháng 12 đạt <span class=\"num\">52.4</span> điểm, tiếp tục nằm trên ngưỡng trung tính 50 điểm tháng thứ 6 liên tiếp. Cùng lúc đó, chỉ số IIP tháng 12 tăng <span class=\"num\">8.50%</span> YoY, đóng góp vào mức tăng trưởng bán lẻ hàng hóa và dịch vụ tiêu dùng <span class=\"num\">9.80%</span> trong cùng kỳ.",
+      "graph": {
+        "type": "bar",
+        "title": "PMI & IIP YoY tháng 12/2026",
+        "items": [
+          {
+            "label": "PMI T10",
+            "value": 51.2,
+            "color": "pos"
+          },
+          {
+            "label": "PMI T11",
+            "value": 51.8,
+            "color": "pos"
+          },
+          {
+            "label": "PMI T12",
+            "value": 52.4,
+            "color": "pos"
+          },
+          {
+            "label": "Ngưỡng 50",
+            "value": 50,
+            "color": "target"
+          }
+        ]
+      },
+      "data_items": [
+        {
+          "name": "PMI Ngành sản xuất",
+          "value": "52.4 điểm",
+          "signal": "pos",
+          "note": "MoM +0.6 điểm ▲ · T11 đạt 51.8 điểm"
+        },
+        {
+          "name": "IIP Sản xuất công nghiệp",
+          "value": "+8.50%",
+          "signal": "pos",
+          "note": "YoY +8.50% ▲ · T11 đạt +8.10%"
+        },
+        {
+          "name": "Tổng mức bán lẻ & dịch vụ",
+          "value": "+9.80%",
+          "signal": "pos",
+          "note": "YoY +9.80% ▲ · Lũy kế cả năm +9.50%"
+        }
+      ]
+    },
+    {
+      "id": "group2",
+      "tab": "Ngoại thương & FDI",
+      "title": "Ngoại thương & Dòng vốn đầu tư",
+      "tag": "g2",
+      "source_note": "Nguồn: Tổng cục Hải quan, Bộ KH&ĐT",
+      "lead": "Kim ngạch xuất khẩu tháng 12 đạt <span class=\"num\">35.20</span> tỷ USD, tăng <span class=\"num\">11.20%</span> YoY, trong khi nhập khẩu đạt <span class=\"num\">32.10</span> tỷ USD. Cán cân thương mại tháng 12 ghi nhận xuất siêu <span class=\"num\">3.10</span> tỷ USD, đưa tổng xuất siêu cả năm 2026 lên mức kỷ lục <span class=\"num\">28.50</span> tỷ USD.",
+      "graph": {
+        "type": "bar",
+        "title": "Cán cân thương mại T10 - T12/2026 (Tỷ USD)",
+        "items": [
+          {
+            "label": "XK T12",
+            "value": 35.2,
+            "color": "pos"
+          },
+          {
+            "label": "NK T12",
+            "value": 32.1,
+            "color": "neg"
+          },
+          {
+            "label": "Xuất siêu T12",
+            "value": 3.1,
+            "color": "target"
+          }
+        ]
+      },
+      "data_items": [
+        {
+          "name": "Kim ngạch xuất khẩu",
+          "value": "35.20 tỷ USD",
+          "signal": "pos",
+          "note": "YoY +11.20% ▲ · MoM +2.40%"
+        },
+        {
+          "name": "Kim ngạch nhập khẩu",
+          "value": "32.10 tỷ USD",
+          "signal": "neu",
+          "note": "YoY +9.80% ▲ · MoM +1.80%"
+        },
+        {
+          "name": "FDI thực hiện lũy kế",
+          "value": "23.50 tỷ USD",
+          "signal": "pos",
+          "note": "YoY +9.20% ▲ · Năm 2025 đạt 21.52 tỷ USD"
+        }
+      ]
+    },
+    {
+      "id": "group3",
+      "tab": "Lạm phát & Tiền tệ",
+      "title": "Lạm phát, Lãi suất & Tỷ giá",
+      "tag": "g3",
+      "source_note": "Nguồn: TCTK, VBMA, NHNN",
+      "lead": "CPI tháng 12 tăng <span class=\"num\">3.45%</span> YoY, duy trì xu hướng kiểm soát tốt dưới ngưỡng mục tiêu <span class=\"num\">4.50%</span>. Lãi suất liên ngân hàng qua đêm giảm về mức <span class=\"num\">4.15%</span>, trong khi tỷ giá USD/VND hạ nhiệt xuống <span class=\"num\">25,250</span> VND/USD nhờ nguồn cung ngoại tệ dồi dào từ xuất khẩu và FDI.",
+      "graph": {
+        "type": "bar",
+        "title": "CPI YoY và Lãi suất LNH qua đêm T12",
+        "items": [
+          {
+            "label": "CPI T11",
+            "value": 3.78,
+            "color": "neg"
+          },
+          {
+            "label": "CPI T12",
+            "value": 3.45,
+            "color": "pos"
+          },
+          {
+            "label": "Mục tiêu CPI",
+            "value": 4.5,
+            "color": "target"
+          }
+        ]
+      },
+      "data_items": [
+        {
+          "name": "CPI YoY",
+          "value": "3.45%",
+          "signal": "pos",
+          "note": "MoM +0.12% ▲ · T11 đạt 3.78%"
+        },
+        {
+          "name": "Lãi suất LNH qua đêm",
+          "value": "4.15%",
+          "signal": "pos",
+          "note": "MoM -0.35% ▼ · T11 đạt 4.50%"
+        },
+        {
+          "name": "Tỷ giá USD/VND (NHNN)",
+          "value": "25,250 VND",
+          "signal": "pos",
+          "note": "MoM -0.45% ▼ · T11 đạt 25,365 VND"
+        }
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "Rủi ro địa chính trị và chi phí vận tải biển",
+      "level": "high",
+      "detail": "Biến động cước vận tải container quốc tế có thể gây áp lực lên chi phí nhập khẩu nguyên liệu đầu vào của các doanh nghiệp sản xuất."
+    },
+    {
+      "title": "Áp lực đáo hạn trái phiếu doanh nghiệp Q1/2027",
+      "level": "medium",
+      "detail": "Khối lượng TPDN riêng lẻ đáo hạn trong quý 1/2027 tập trung nhiều ở nhóm bất động sản, đòi hỏi theo dõi sát thanh khoản hệ thống."
+    }
+  ],
+  "catalysts": [
+    {
+      "title": "Đẩy mạnh giải ngân vốn đầu tư công",
+      "detail": "Các dự án hạ tầng giao trọng điểm tăng tốc hoàn thành vào cuối năm tạo hiệu ứng lan tỏa cho ngành vật liệu xây dựng và thi công."
+    },
+    {
+      "title": "Nguồn cung ngoại tệ dồi dào cuối năm",
+      "detail": "Dòng tiền kiều hối và kết dư cán cân thương mại tích cực hỗ trợ NHNN tăng dự trữ ngoại hối và ổn định tỷ giá."
+    }
+  ],
+  "key_takeaways": [
+    "⭐ Kinh tế vĩ mô tháng 12/2026 tiếp tục duy trì đà phục hồi vững chắc với PMI đạt 52.4 điểm và IIP tăng 8.50% YoY.",
+    "Cán cân thương mại ghi nhận kỷ lục xuất siêu 28.50 tỷ USD cho cả năm 2026, tạo bệ đỡ vững chắc cho ổn định tỷ giá.",
+    "Lạm phát CPI YoY ở mức 3.45%, hoàn thành mục tiêu dưới 4.5% của Quốc hội và mở ra dư địa chính sách tiền tệ nới lỏng linh hoạt."
+  ],
+  "_sources_coverage": {
+    "available": [
+      "PMI",
+      "NSO",
+      "Customs",
+      "VBMA",
+      "VNBA"
+    ],
+    "missing": [],
+    "user_override": false,
+    "retry_hint": null
+  },
+  "_data_provenance": {
+    "sources_files": {
+      "nso_dec_2026.txt": [
+        "CPI",
+        "IIP",
+        "FDI",
+        "bán lẻ"
+      ],
+      "pmi_dec_2026.txt": [
+        "PMI headline"
+      ],
+      "customs_dec_2026.txt": [
+        "XNK",
+        "cán cân thương mại"
+      ],
+      "vbma_weekly_dec_2026.txt": [
+        "LNH",
+        "tỷ giá"
+      ],
+      "vnba_monthly_dec_2026.txt": [
+        "tín dụng",
+        "lãi suất"
+      ]
+    }
+  }
+}
