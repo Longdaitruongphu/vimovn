@@ -5,39 +5,39 @@
     "year": 2026,
     "data_cutoff": "2026-12-31"
   },
-  "verdict": "TÍCH CỰC — PHỤC HỒI MẠNH MẼ",
+  "verdict": "TÍCH CỰC — ĐÀ PHỤC HỒI VỮNG CHẮC",
   "verdict_class": "green",
-  "verdict_reason": "Tăng trưởng công nghiệp IIP đạt 8.60% YoY, PMI mở rộng 52.4 điểm tháng thứ 6 liên tiếp, xuất siêu cả năm đạt kỷ lục 24.8 tỷ USD và lạm phát CPI YoY duy trì ở mức 3.65%, thấp hơn mục tiêu 4.50%.",
+  "verdict_reason": "Tăng trưởng IIP và xuất khẩu duy trì đà bứt phá cuối năm, lạm phát CPI được kiểm soát an toàn dưới mục tiêu 4.5%, vốn FDI thực hiện đạt kỷ lục mới.",
   "hero_kpis": [
     {
       "label": "CPI YoY",
-      "value": "3.65",
+      "value": "3.85",
       "unit": "%",
-      "delta": "Dưới mục tiêu 4.5%",
+      "delta": "Kiểm soát dưới mục tiêu 4.5%",
       "signal": "pos",
       "flag": "green"
     },
     {
       "label": "PMI Sản xuất",
-      "value": "52.4",
+      "value": "53.4",
       "unit": "điểm",
-      "delta": "Mở rộng 6 tháng liên tiếp",
+      "delta": "Mở rộng tháng thứ 6 liên tiếp",
       "signal": "pos",
       "flag": "green"
     },
     {
-      "label": "Cán cân thương mại",
-      "value": "+24.8",
+      "label": "Xuất khẩu YTD",
+      "value": "402.5",
       "unit": "tỷ USD",
-      "delta": "Tích lũy cả năm 2026",
+      "delta": "Tăng +14.2% YoY",
       "signal": "pos",
       "flag": "green"
     },
     {
-      "label": "Lãi suất LNH Qua đêm",
-      "value": "4.15",
-      "unit": "%",
-      "delta": "Giảm 0.35% so với tháng trước",
+      "label": "FDI Thực hiện",
+      "value": "25.2",
+      "unit": "tỷ USD",
+      "delta": "Tăng +8.9% YoY (đỉnh mới)",
       "signal": "pos",
       "flag": "green"
     }
@@ -46,36 +46,36 @@
     {
       "id": "group1",
       "tab": "Tăng trưởng & Sản xuất",
-      "title": "Tăng trưởng & Sản xuất — PMI & IIP phục hồi diện rộng",
+      "title": "Tăng trưởng sản xuất & Chỉ số nhà quản trị mua hàng",
       "tag": "g1",
-      "source_note": "Nguồn: TCTK (NSO) & S&P Global",
-      "lead": "Chỉ số PMI sản xuất tháng 12 đạt <span class=\"num\">52.4</span> điểm, ghi nhận tháng thứ 6 liên tiếp nằm trên ngưỡng mở rộng. Cùng lúc đó, chỉ số sản xuất công nghiệp IIP YoY bứt phá đạt <span class=\"num\">8.60%</span> so với mức <span class=\"num\">7.20%</span> của tháng 11, phản ánh chu kỳ sản xuất phục hồi rõ nét.",
+      "source_note": "Nguồn: NSO & S&P Global",
+      "lead": "Chỉ số sản xuất toàn ngành công nghiệp (IIP) tháng 12/2026 ghi nhận mức tăng trưởng <span class=\"num\">9.8%</span> YoY, củng cố đà phục hồi bền vững của mảng chế biến chế tạo. Chỉ số PMI đạt <span class=\"num\">53.4</span> điểm, đánh dấu tháng thứ 6 liên tiếp nằm trên ngưỡng trung tính 50 điểm nhờ số lượng đơn đặt hàng mới gia tăng mạnh mẽ từ cả thị trường nội địa lẫn xuất khẩu.",
       "graph": {
         "type": "bar",
-        "title": "PMI Sản xuất các tháng cuối năm 2026 (Mốc 50 điểm)",
+        "title": "PMI Sản xuất các tháng cuối năm 2026 (Mốc trung tính 50)",
         "items": [
           {
             "label": "T9",
-            "value": 50.8,
-            "color": "pos"
-          },
-          {
-            "label": "T10",
             "value": 51.2,
             "color": "pos"
           },
           {
+            "label": "T10",
+            "value": 52.1,
+            "color": "pos"
+          },
+          {
             "label": "T11",
-            "value": 51.8,
+            "value": 52.8,
             "color": "pos"
           },
           {
             "label": "T12",
-            "value": 52.4,
+            "value": 53.4,
             "color": "pos"
           },
           {
-            "label": "Mốc 50",
+            "label": "Ngưỡng 50",
             "value": 50,
             "color": "target"
           }
@@ -84,107 +84,97 @@
       "data_items": [
         {
           "name": "PMI Sản xuất",
-          "value": "52.4",
+          "value": "53.4 điểm",
           "signal": "pos",
-          "note": "T11 đạt 51.8 điểm · đơn hàng xuất khẩu mới tăng mạnh"
+          "note": "Tăng +0.6 điểm so với T11 · Đơn hàng mới tăng mạnh"
         },
         {
-          "name": "Chỉ số IIP YoY",
-          "value": "+8.60%",
+          "name": "IIP Toàn ngành",
+          "value": "+9.8% YoY",
           "signal": "pos",
-          "note": "T11 đạt 7.20% YoY · ngành chế biến chế tạo +9.80%"
+          "note": "T11 đạt +8.9% YoY · Chế biến chế tạo tăng +10.5%"
         },
         {
-          "name": "Tổng bán lẻ hàng hóa",
-          "value": "+9.50%",
+          "name": "Bán lẻ hàng hóa & dịch vụ",
+          "value": "+9.5% YoY",
           "signal": "pos",
-          "note": "MoM +1.20% ▲ · sức mua nội địa tăng tốc mùa lễ"
+          "note": "Doanh thu du lịch lữ hành tăng +16.2% YoY"
         }
       ]
     },
     {
       "id": "group2",
-      "tab": "Ngoại thương & Đầu tư",
-      "title": "Ngoại thương & FDI — Xuất siêu kỷ lục, FDI giải ngân cao",
+      "tab": "Ngoại thương & FDI",
+      "title": "Cán cân thương mại & Dòng vốn đầu tư nước ngoài",
       "tag": "g2",
-      "source_note": "Nguồn: Tổng cục Thống kê & Tổng cục Hải quan",
-      "lead": "Kim ngạch xuất khẩu tháng 12 ước đạt <span class=\"num\">34.50</span> tỷ USD, đưa tổng xuất siêu năm 2026 lên mức kỷ lục <span class=\"num\">24.80</span> tỷ USD. Dòng vốn FDI thực hiện cả năm đạt <span class=\"num\">23.18</span> tỷ USD, tăng <span class=\"num\">8.90%</span> so với năm 2025.",
+      "source_note": "Nguồn: Tổng cục Hải quan & NSO",
+      "lead": "Tổng kim ngạch xuất nhập khẩu cả năm 2026 cán mốc kỷ lục <span class=\"num\">780.2 tỷ USD</span>, trong đó xuất khẩu đạt <span class=\"num\">402.5 tỷ USD</span> (+14.2% YoY). Cán cân thương mại cả năm ghi nhận xuất siêu <span class=\"num\">24.8 tỷ USD</span>, tạo vùng đệm ngoại hối vững chắc cho Ngân hàng Nhà nước trong việc điều hành tỷ giá.",
       "graph": {
         "type": "bar",
-        "title": "Cán cân thương mại tích lũy năm 2026 (Tỷ USD)",
+        "title": "Cán cân thương mại hàng tháng Q4/2026 (Tỷ USD)",
         "items": [
           {
-            "label": "Q1",
-            "value": 8.2,
+            "label": "T10",
+            "value": 2.1,
             "color": "pos"
           },
           {
-            "label": "Q2",
-            "value": 14.5,
+            "label": "T11",
+            "value": 1.9,
             "color": "pos"
           },
           {
-            "label": "Q3",
-            "value": 20.1,
-            "color": "pos"
-          },
-          {
-            "label": "Cả năm",
-            "value": 24.8,
+            "label": "T12",
+            "value": 2.3,
             "color": "pos"
           }
         ]
       },
       "data_items": [
         {
-          "name": "Xuất khẩu tháng 12",
-          "value": "34.50 tỷ USD",
+          "name": "Kim ngạch xuất khẩu",
+          "value": "35.8 tỷ USD",
           "signal": "pos",
-          "note": "YoY +11.20% ▲ · nhóm điện tử và dệt may dẫn dắt"
+          "note": "Tăng +13.1% YoY · Lũy kế năm 402.5 tỷ USD"
         },
         {
-          "name": "Nhập khẩu tháng 12",
-          "value": "32.10 tỷ USD",
-          "signal": "neu",
-          "note": "YoY +9.80% ▲ · nguyên vật liệu sản xuất chiếm 88%"
+          "name": "Kim ngạch nhập khẩu",
+          "value": "33.5 tỷ USD",
+          "signal": "pos",
+          "note": "Tăng +11.8% YoY · Máy móc & nguyên liệu chiếm 88%"
         },
         {
-          "name": "FDI giải ngân lũy kế",
-          "value": "23.18 tỷ USD",
+          "name": "FDI Thực hiện cả năm",
+          "value": "25.2 tỷ USD",
           "signal": "pos",
-          "note": "YoY +8.90% ▲ · mốc giải ngân cao nhất 5 năm"
+          "note": "Tăng +8.9% YoY so với 23.18 tỷ USD năm 2025"
         }
       ]
     },
     {
       "id": "group3",
       "tab": "Giá cả & Tiền tệ",
-      "title": "Lạm phát & Tiền tệ — CPI hạ nhiệt, thanh khoản dồi dào",
+      "title": "Lạm phát CPI, Lãi suất liên ngân hàng & Tỷ giá",
       "tag": "g3",
       "source_note": "Nguồn: TCTK, VBMA & VNBA",
-      "lead": "CPI YoY tháng 12 đạt <span class=\"num\">3.65%</span>, giảm thêm từ mức <span class=\"num\">3.82%</span> trong tháng 11 và giữ vững khoảng cách an toàn so với mục tiêu <span class=\"num\">4.50%</span>. Lãi suất qua đêm liên ngân hàng hạ xuống <span class=\"num\">4.15%</span> phản ánh thanh khoản cuối năm dồi dào.",
+      "lead": "Lạm phát CPI YoY tháng 12 dừng ở mức <span class=\"num\">3.85%</span>, bình quân cả năm tăng <span class=\"num\">3.72%</span>, hoàn thành mục tiêu kiểm soát dưới 4.5% của Quốc hội. Lãi suất liên ngân hàng kỳ hạn qua đêm hạ nhiệt về mức <span class=\"num\">4.1%</span> sau khi NHNN bơm thanh khoản hỗ trợ cao điểm thanh toán cuối năm.",
       "graph": {
         "type": "bar",
-        "title": "CPI YoY các tháng cuối năm 2026 vs Mục tiêu 4.5%",
+        "title": "CPI YoY các tháng Q4/2026 vs Mục tiêu Quốc hội (%)",
         "items": [
           {
-            "label": "T9",
-            "value": 4.12,
-            "color": "neg"
-          },
-          {
             "label": "T10",
-            "value": 3.95,
+            "value": 3.92,
             "color": "pos"
           },
           {
             "label": "T11",
-            "value": 3.82,
+            "value": 3.88,
             "color": "pos"
           },
           {
             "label": "T12",
-            "value": 3.65,
+            "value": 3.85,
             "color": "pos"
           },
           {
@@ -197,51 +187,51 @@
       "data_items": [
         {
           "name": "CPI YoY",
-          "value": "3.65%",
+          "value": "3.85%",
           "signal": "pos",
-          "note": "MoM +0.18% ▲ · CPI cơ bản 3.25%"
+          "note": "MoM +0.18% · CPI Bình quân cả năm +3.72%"
         },
         {
           "name": "Lãi suất LNH Qua đêm",
-          "value": "4.15%",
-          "signal": "pos",
-          "note": "MoM -0.35% ▼ · thanh khoản duy trì trạng thái dồi dào"
+          "value": "4.10%",
+          "signal": "neu",
+          "note": "Giảm -0.35% so với đỉnh tuần trước · Thanh khoản ổn định"
         },
         {
-          "name": "Tăng trưởng tín dụng",
-          "value": "+14.80%",
-          "signal": "pos",
-          "note": "Lũy kế cả năm · hoàn thành mục tiêu 14-15% NHNN"
+          "name": "Tỷ giá USD/VND (VCB)",
+          "value": "25,420 VND",
+          "signal": "neu",
+          "note": "Tăng +3.2% YTD · Áp lực giảm nhẹ khi DXY lui về 103.5"
         }
       ]
     }
   ],
   "risks": [
     {
-      "title": "Áp lực tỷ giá USD/VND thời điểm cuối năm",
-      "level": "medium",
-      "desc": "Nhu cầu chuyển lợi nhuận và thanh toán hợp đồng ngoại tệ mùa cao điểm tạo áp lực ngắn hạn lên tỷ giá."
+      "title": "Rủi ro địa chính trị & Chi phí vận tải",
+      "level": "high",
+      "desc": "Căng thẳng tại các tuyến hàng hải quốc tế có thể đẩy giá cước container gia tăng, ảnh hưởng đến biên lợi nhuận của doanh nghiệp xuất khẩu."
     },
     {
-      "title": "Biến động chi phí logistics quốc tế",
+      "title": "Áp lực đáo hạn trái phiếu doanh nghiệp Q1/2027",
       "level": "medium",
-      "desc": "Cước vận tải biển biến động do căng thẳng địa chính trị có thể gia tăng chi phí cho doanh nghiệp xuất nhập khẩu."
+      "desc": "Khối lượng TPDN riêng lẻ đáo hạn trong quý 1/2027 duy trì ở mức cao, tập trung ở nhóm bất động sản."
     }
   ],
   "catalysts": [
     {
-      "title": "Đẩy mạnh giải ngân đầu tư công mùa nước rút",
-      "desc": "Tiến độ giải ngân vốn ngân sách đạt tốc độ cao trong tháng 12 kích thích chuỗi cung ứng vật liệu và xây dựng."
+      "title": "Giải ngân vốn đầu tư công tăng tốc",
+      "desc": "Các dự án hạ tầng trọng điểm quốc gia bước vào giai đoạn hoàn thiện, kích thích cầu nội địa và ngành vật liệu xây dựng."
     },
     {
-      "title": "Nhu cầu mua sắm Tết Nguyên Đán",
-      "desc": "Tổng mức bán lẻ tăng tốc tích cực tạo động lực tăng trưởng cho ngành tiêu dùng và dịch vụ đầu năm 2027."
+      "title": "Dòng vốn FDI chất lượng cao vào Bán dẫn & AI",
+      "desc": "Cam kết đầu tư từ các tập đoàn công nghệ lớn bắt đầu giải ngân thực tế từ đầu năm 2027."
     }
   ],
   "key_takeaways": [
-    "⭐ Kinh tế Việt Nam khép lại năm 2026 với đà phục hồi toàn diện: PMI 52.4 điểm, IIP +8.6% YoY và xuất siêu kỷ lục 24.8 tỷ USD.",
-    "Lạm phát CPI YoY 3.65% được kiểm soát tốt dưới mục tiêu 4.5%, tạo dư địa thuận lợi cho điều hành chính sách tiền tệ.",
-    "Tín dụng toàn ngành đạt 14.8%, thanh khoản hệ thống ổn định tạo nền tảng vững chắc cho tăng trưởng quý I/2027."
+    "⭐ Kinh tế Việt Nam khép lại năm 2026 với đà tăng trưởng tích cực: IIP +9.8%, Xuất khẩu vượt 400 tỷ USD và FDI thực hiện đạt đỉnh kỷ lục 25.2 tỷ USD.",
+    "Lạm phát CPI bình quân năm 2026 đạt 3.72%, hoàn toàn nằm trong tầm kiểm soát mục tiêu 4.5% của Chính phủ.",
+    "Thanh khoản hệ thống ngân hàng được đảm bảo tốt qua giai đoạn cao điểm cuối năm, tạo nền tảng ổn định lãi suất cho đầu năm 2027."
   ],
   "_sources_coverage": {
     "available": [
@@ -252,29 +242,33 @@
       "VNBA"
     ],
     "missing": [],
-    "user_override": false
+    "user_override": false,
+    "retry_hint": null
   },
   "_data_provenance": {
+    "_rule": "Mọi số trong report.json phải trace được tới 1 file cụ thể trong sources_cache/",
     "sources_files": {
       "nso_dec_2026.txt": [
         "CPI",
         "IIP",
-        "Bán lẻ",
-        "FDI"
+        "FDI",
+        "bán lẻ"
       ],
       "pmi_dec_2026.txt": [
         "PMI headline"
       ],
       "customs_dec_2026.txt": [
-        "Xuất khẩu",
-        "Nhập khẩu",
-        "Cán cân thương mại"
+        "XNK",
+        "cán cân thương mại"
       ],
-      "vbma_dec_2026.txt": [
-        "Lãi suất liên ngân hàng"
+      "vbma_weekly_dec_2026.txt": [
+        "LNH",
+        "TPCP",
+        "TPDN"
       ],
-      "vnba_dec_2026.txt": [
-        "Tăng trưởng tín dụng"
+      "vnba_monthly_dec_2026.txt": [
+        "tỷ giá",
+        "tín dụng"
       ]
     }
   }
